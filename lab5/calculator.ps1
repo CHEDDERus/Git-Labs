@@ -5,3 +5,4 @@
 
 Write-Output (Add-Numbers 2 3)
 Write-Output (Add-Numbers 10 5)
+Write-Output (Add-Numbers 7 8)
